@@ -1,0 +1,151 @@
+/* === нежно-зеленый минималимтичный стиль для резюме === */
+
+
+:root {
+    --bg: #f5fbf7;
+    --card: #ffffff;
+    --accent: #86cfa0;
+    --text: 23332b;
+    --muted: #6c8576;
+    --border: #dcefe1;
+    --font: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* общий  стиль страцы */
+body {
+    background-color: #b2f0e3; /* нежно-бирюзовый фон */
+    color: var(--text);
+    font-family: var(--font);
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.resume {
+    background: #ffffff; /* белый блок */
+    max-width: 800px;
+    width: 100%;
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 0 6px 25px rgba(50, 70, 60, 0.01);
+}
+
+/* Загаловок */
+header {
+    text-align: center;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+}
+header h1 {
+    font-size: 2rem;
+    margin: 0;
+    color: var(--text);
+}
+header p {
+    font-size: 1.1rem;
+    color: var(--accent);
+    margin: 6px 0 0 0;
+}
+
+/* Секции */
+section {
+    margin-bottom: 24px;
+}
+section h2 {
+    color: var(--accent);
+    border-left: 4px solid var(--accent);
+    padding-left: 10px;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0, 5px;
+}
+
+/* Контакты */
+#contact ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+#contacts li {
+    margin-bottom: 6px;
+    font-size: 0, 95rem;
+}
+#contacts a {
+    color: var(--accent);
+    text-decoration: none;
+}
+#contacts a:hover {
+    text-decoration: underline;
+}
+
+/* Навыки */
+#about p {
+    font size: 1rem;
+    color;
+var(--text);
+    line-height: 1.6;
+    margin: 0;
+}
+#skills li {
+    background: #ebf8ef:
+    border: 1px solid #d5ead9;
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: 0, 9rem;
+    color: #314c3e;
+}
+
+/* Проекты */
+#projects .project {
+    border-left: 3px solid var(--accent);
+    padding: 12px;
+    margin-bottom: 10px;
+}
+#projects h3 {
+    margin: 0;
+    color: var9(--text);
+}
+#projects p {
+    margin: 4px 0 0 0;
+    color: var(--muted);
+}
+
+/* Образование */
+#education p {
+    font-size: 0, 95rem;
+    margin: 0;
+}
+
+/* Подвал */
+footer {
+    text-align: center;
+    border-top: 1px solid var(--border);
+    margin-top: 20px;
+    padding-top: 10px
+    font-size: 0, 9rem;
+    color: var(--muted);
+}
+
+/* Адаптив */
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    .resume {
+        padding: 20px
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+}
+
+
+
+
+
+
